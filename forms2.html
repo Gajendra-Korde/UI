@@ -1,0 +1,59 @@
+<!--
+    * range-
+           attributes-  max, min, step, value
+
+    * color- 
+            attributes- type="color",value="#ff0000"
+
+    * date-
+          attribute- type="date", value=(yyyy-mm-dd),min,max        
+      
+    * datetime-local-
+                attributes- value="2026-02-15T06:12",min,max      
+
+    if we want to apply css with id we need to take # idname
+    if we want to apply css with class we need to take . classname
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Forms 2.0</title>
+    <style>
+       #myrange{
+             margin: 10px;
+             padding: 10px;
+       }
+    </style>
+</head>
+<body>
+    <fieldset style="width: 50%;">
+        <legend>Form Attributes</legend>
+    <form action="/test" method="post">
+        <input type="range" min="0" max="100" step="10" value="50" id="myrange">
+        <label for="">Valume</label><br><br>
+
+        <input type="color" value="#ff0000" name="" id="">
+        <label for="">Choose Color</label><br><br>
+        <input type="date" value="2004-12-01"><br><br>
+
+        <input type="datetime-local"value="2026-02-15T06:14" name="" id=""><br><br>
+
+        <input type="time" value="06:19" name="" id=""><br><br>
+
+        <input type="file" accept="image/png,image/jpeg" name="" id="">
+        <label for="">Choose File</label><br><br>
+
+        <input type="search" placeholder="search what ever you want" name="" id="">
+        <label for="">Search</label><br><br>
+
+        <input type="url" pattern="http://*" placeholder="http://amazon.in" id="">
+        <label for="">Url</label><br><br>
+
+        <input type="week" name="" id="">
+    </form>
+    </fieldset>
+</body>
+</html>

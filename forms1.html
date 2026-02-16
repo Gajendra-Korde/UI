@@ -1,0 +1,91 @@
+<!--
+    <legend/> tag used to get the heading in the border
+    <fieldset/> tag used to get the round border
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms 1.x</title>
+    <style>
+        form{
+            color: aliceblue;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: medium;
+            border: 1px solid black;
+            background:linear-gradient(45deg,aqua,blue);
+            margin: 10px;
+            padding: 10px;
+            border-radius: 15px;
+            justify-items: center;
+        }
+        button{
+            border: 1px solid black;
+            border-radius: 8px;
+            margin: 5px;
+            padding: 5px;
+            color: black;   
+        }
+        fieldset{
+            margin: auto;
+            width: 50%;
+            border: 1px solid black;
+            border-radius: 20px;
+        
+
+        }
+        legend{
+            text-align: center;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <fieldset>
+    <legend>Registration Form</legend>
+    <form action="" method="post">
+        <p>
+            <label for="">Title</label> <br>
+            <label for=""><input type="radio" name="title" value="mr" id=""> Mr</label>
+            <label for=""><input type="radio" name="title" value="ms" id=""> Ms</label>
+            <label for=""><input type="radio" value="Miss" name="title" id=""> Miss</label>
+        </p>
+        <p>
+            <label for="">First Name</label> <br>
+            <input type="text" name="first_name" id="" required placeholder="enter your first name">
+        </p>
+        <p>
+            <label for="">Last Name</label><br>
+            <input type="text" name="last_name" id="" required placeholder="enter your last name">
+        </p>
+        <p>
+            <label for="">Email</label><br>
+            <input type="email" name="userEmail" id="" required placeholder="enter your email">
+        </p>
+        <p>
+            <label for="">Mobile Number</label><br>
+            <input type="tel" name="mobile_number" id="" maxlength="10" required placeholder="enter your mobile number">
+        </p>
+        <p>
+            <label for="">Password</label><br>
+            <input type="password" name="user_password" id="" maxlength="6" required placeholder="enter your password">
+        </p>
+        <p>
+        <label for="">Course</label><br>
+        <select name="" id="">
+            <option value="">Fullstack Java</option>
+            <option value="">UI Fullstack</option>
+            <option value="">DataScience</option>
+        </select></p> <br>
+        <p>
+            <label for="">
+                <input type="checkbox" value="terms">I Agree <a href="http://ashokit.in">Terms & Conditions</a>
+            </label>
+        </p>
+      <center>  <button type="submit">Submit</button>
+        <button type="reset">Reset</button> </center>
+    </form>
+    </fieldset>
+</body>
+</html>

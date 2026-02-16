@@ -1,0 +1,102 @@
+<!--
+     autofocus- whenever we use this attribute the cursor will come automatically in particualr input
+     outline-none - used to remove the outline for border
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebForms 2.0</title>
+    <style>
+        fieldset{
+            justify-items: center;
+            width: 50%;
+            margin: auto;
+            padding: 10px;
+            border-color: black;
+            border: 1px solid red;
+            border-radius: 20px;
+            background:linear-gradient(45deg,purple,rgb(4, 165, 194));
+        }
+        legend{
+            background: linear-gradient(45deg,yellow,aqua);
+            color: black;
+            padding: 5px;
+            border: 1px solid red;
+            border-radius: 20px;
+            text-align: center;
+        }
+        label{
+            display: block;
+            margin: auto;
+            padding: 5px;
+            color: antiquewhite;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        input{
+            border: 1px solid black;
+            border-radius: 20px;
+            width: 200px;
+            height: 20px;
+            outline: none;
+        }
+        article{
+            margin: auto;
+            padding: 5px;
+        }
+        button{
+            border: 1px solid black;
+            border-radius: 20px;
+            color: black;
+            margin-inline-start: 20px;
+            padding: 5px;
+            display:inline-flex;
+            float:center;
+        }
+          .add{
+            border: 1px solid black;
+            border-radius: 20px;
+            margin: 5px;
+            padding: 5px;
+            font-family: Arial, Helvetica, sans-serif;
+          }
+    </style>
+</head>
+<body> <form action="data" method="post">
+    <fieldset>
+    <legend>Registration</legend>
+    <article>
+        <label for="">FirstName</label>
+        <input type="text" placeholder="enter your firstname" autofocus>
+    </article>
+
+     <article>
+        <label for="">LastName</label>
+        <input type="text" placeholder="enter your lastname" autofocus>
+    </article>
+
+     <article>
+        <label for="">Email</label>
+        <input type="email" placeholder="enter your email" autofocus required>
+    </article>
+      
+     <article>
+        <label for="">Mobile</label>
+        <input type="tel" placeholder="enter your mobile number" value="+91-" autofocus required>
+    </article>
+    <article>
+        <label for="">Date</label>
+        <input type="date" placeholder="enter your DOB" autofocus required>
+    </article>
+    <section>
+        <label for="">Address:</label>
+        <textarea cols="40" rows="6" name="address" id="" class="add" placeholder="enter your address"></textarea>
+    </section>
+<button type="submit" style="margin-left: 250px;">Submit</button>
+    <button type="reset">Reset</button>
+</fieldset>
+    </form>
+</body>
+</html>         
